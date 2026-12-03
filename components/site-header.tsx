@@ -10,7 +10,7 @@ export function SiteHeader() {
             <Coffee className="h-5 w-5" />
           </span>
           <span className="font-display text-xl font-semibold tracking-tight">
-            Roast &amp; Co.
+            Ahmed hassaan 
           </span>
         </Link>
 
